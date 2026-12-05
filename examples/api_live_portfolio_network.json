@@ -1,0 +1,20 @@
+{
+  "name": "Live Gemini Replication · Portfolio Allocation & Network Topology",
+  "mode": "api",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "study": "portfolio",
+  "agents": 5,
+  "rounds": 3,
+  "task_count": 10,
+  "repetitions": 1,
+  "seed": 42,
+  "temperature": 1.4,
+  "send_temperature": true,
+  "protocols": ["independent", "peer", "ring", "rewired"],
+  "branch_order": "counterbalanced",
+  "free_tier": true,
+  "requests_per_minute": 12.5,
+  "request_limit": 600,
+  "notes": "Live 450-call study on balanced $10k portfolios (Global vs US/Tech tilt) with k=2 ring contrast and ML ablation."
+}

@@ -1,0 +1,51 @@
+# Python / OS / Local Runtime
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+lab-data/
+test-results/
+*.sqlite3*
+tmp/
+
+# Exclude all PDFs, PPTs, speaker notes, LaTeX/reports, and archives
+*.pdf
+*.pptx
+*.docx
+*.zip
+*.tex
+SPEAKER_NOTES_15_SLIDES.md
+FINAL_PROJECT_REPORT.md
+CONTRIBUTION_AND_EVIDENCE_GUIDE.md
+CONTRIBUTION_HANDOFF.md
+LLM_HANDOFF_LIVE_API.md
+PPT_AGENT_SLIDE_ADDITION_SPEC.md
+START_HERE.md
+ppt_generator.py
+deliverables/
+docs/
+
+# Exclude Debate Lab web application, UI, PDE solver & synthetic tools
+app.py
+Start.command
+web/
+tools/
+debate_lab/server.py
+debate_lab/fokker_planck.py
+debate_lab/theory.py
+tests/test_experiment.py
+tests/test_http.py
+tests/test_paper_replication.py
+tests/test_tools.py
+
+# Exclude unused configs & non-live result outputs
+examples/api_core_config.json
+examples/custom_tasks.json
+examples/llm_judge_tasks_40.json
+examples/network_api.json
+examples/network_manual_pilot.json
+examples/program_tasks_40.audit.json
+examples/program_tasks_40.json
+results/completed_live_portfolio_450_slides.pptx
+results/fokker-planck/

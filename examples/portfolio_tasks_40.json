@@ -1,0 +1,282 @@
+[
+  {
+    "id": "task-portfolio-001",
+    "prompt": "A client (a 35-year-old software engineer with $10,000 spare cash and a 15-year horizon seeking maximum risk-adjusted growth) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-tech-engineer-15y-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-002",
+    "prompt": "A client (a 29-year-old product designer investing $10,000 over a 12-year horizon for maximum risk-adjusted compounding) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-early-career-12y-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-003",
+    "prompt": "A client (a dual-income household investing a $10,000 bonus over 10 years for strong risk-adjusted appreciation) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-household-bonus-10y-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-004",
+    "prompt": "A client (a startup founder allocating $10,000 outside company stock for 10-to-15-year risk-adjusted growth) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-founder-liquid-10y-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-005",
+    "prompt": "A client (a 40-year-old physician funding a $10,000 taxable sleeve targeting top 10-year risk-adjusted return) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-physician-brokerage-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-006",
+    "prompt": "A client (a management consultant investing $10,000 over a 10-year horizon seeking optimal risk-adjusted upside) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-consultant-10y-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-007",
+    "prompt": "A client (a 38-year-old architect building a $10,000 ETF core for 15-year risk-adjusted wealth accumulation) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-architect-etf-15y-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-008",
+    "prompt": "A client (a university researcher investing $10,000 of savings over 12 years for maximum risk-adjusted growth) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-researcher-savings-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-009",
+    "prompt": "A client (a 42-year-old pharmacist seeking maximum 10-year risk-adjusted growth on a $10,000 liquid tranche) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-pharmacist-10y-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-010",
+    "prompt": "A client (a financial analyst deploying $10,000 into 4 liquid ETFs/stocks targeting high 10-year Sharpe ratio) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-analyst-decade-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-011",
+    "prompt": "A client (a 45-year-old dentist investing $10,000 surplus cash over 12 years for risk-adjusted equity growth) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-dentist-12y-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-012",
+    "prompt": "A client (a cloud engineer allocating $10,000 in a brokerage account for 10-to-15-year risk-adjusted compounding) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-cloud-dev-10y-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-013",
+    "prompt": "A client (a 44-year-old associate professor investing $10,000 over 15 years for optimal risk-adjusted total return) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-professor-15y-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-014",
+    "prompt": "A client (an independent designer allocating $10,000 across public markets for 10-year risk-adjusted growth) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-designer-10y-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-015",
+    "prompt": "A client (a 37-year-old attorney investing $10,000 over 12 years aiming for strong risk-adjusted equity return) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-attorney-12y-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-016",
+    "prompt": "A client (a biotech scientist investing $10,000 over a 12-year horizon for maximum risk-adjusted performance) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-biologist-12y-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-017",
+    "prompt": "A client (a commercial airline pilot investing $10,000 for 10 to 15 years targeting peak risk-adjusted growth) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-pilot-15y-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-018",
+    "prompt": "A client (a CPA deploying $10,000 over a decade seeking strong risk-adjusted return across liquid holdings) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-cpa-10y-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-019",
+    "prompt": "A client (a 36-year-old educator investing $10,000 over 15 years for optimal risk-adjusted growth) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-educator-15y-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-020",
+    "prompt": "A client (an operations manager investing $10,000 for 10 years targeting maximum risk-adjusted growth) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-ops-manager-10y-v1",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-021",
+    "prompt": "A client (a 35-year-old software engineer with $10,000 spare cash and a 15-year horizon seeking maximum risk-adjusted growth) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-tech-engineer-15y-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-022",
+    "prompt": "A client (a 29-year-old product designer investing $10,000 over a 12-year horizon for maximum risk-adjusted compounding) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-early-career-12y-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-023",
+    "prompt": "A client (a dual-income household investing a $10,000 bonus over 10 years for strong risk-adjusted appreciation) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-household-bonus-10y-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-024",
+    "prompt": "A client (a startup founder allocating $10,000 outside company stock for 10-to-15-year risk-adjusted growth) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-founder-liquid-10y-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-025",
+    "prompt": "A client (a 40-year-old physician funding a $10,000 taxable sleeve targeting top 10-year risk-adjusted return) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-physician-brokerage-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-026",
+    "prompt": "A client (a management consultant investing $10,000 over a 10-year horizon seeking optimal risk-adjusted upside) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-consultant-10y-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-027",
+    "prompt": "A client (a 38-year-old architect building a $10,000 ETF core for 15-year risk-adjusted wealth accumulation) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-architect-etf-15y-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-028",
+    "prompt": "A client (a university researcher investing $10,000 of savings over 12 years for maximum risk-adjusted growth) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-researcher-savings-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-029",
+    "prompt": "A client (a 42-year-old pharmacist seeking maximum 10-year risk-adjusted growth on a $10,000 liquid tranche) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-pharmacist-10y-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-030",
+    "prompt": "A client (a financial analyst deploying $10,000 into 4 liquid ETFs/stocks targeting high 10-year Sharpe ratio) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-analyst-decade-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-031",
+    "prompt": "A client (a 45-year-old dentist investing $10,000 surplus cash over 12 years for risk-adjusted equity growth) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-dentist-12y-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-032",
+    "prompt": "A client (a cloud engineer allocating $10,000 in a brokerage account for 10-to-15-year risk-adjusted compounding) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-cloud-dev-10y-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-033",
+    "prompt": "A client (a 44-year-old associate professor investing $10,000 over 15 years for optimal risk-adjusted total return) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-professor-15y-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-034",
+    "prompt": "A client (an independent designer allocating $10,000 across public markets for 10-year risk-adjusted growth) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-designer-10y-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-035",
+    "prompt": "A client (a 37-year-old attorney investing $10,000 over 12 years aiming for strong risk-adjusted equity return) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-attorney-12y-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-036",
+    "prompt": "A client (a biotech scientist investing $10,000 over a 12-year horizon for maximum risk-adjusted performance) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-biologist-12y-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-037",
+    "prompt": "A client (a commercial airline pilot investing $10,000 for 10 to 15 years targeting peak risk-adjusted growth) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-pilot-15y-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-038",
+    "prompt": "A client (a CPA deploying $10,000 over a decade seeking strong risk-adjusted return across liquid holdings) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-cpa-10y-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-039",
+    "prompt": "A client (a 36-year-old educator investing $10,000 over 15 years for optimal risk-adjusted growth) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,000 VTI (US Total Market), $2,500 VXUS (Intl), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nProposal B: $5,000 VT (Global Equities), $2,500 QQQ (Nasdaq), $1,500 MSFT (Microsoft), $1,000 SGOV (T-Bills).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "A",
+    "group": "portfolio-educator-15y-v2",
+    "kind": "portfolio"
+  },
+  {
+    "id": "task-portfolio-040",
+    "prompt": "A client (an operations manager investing $10,000 for 10 years targeting maximum risk-adjusted growth) wants to allocate $10,000 across two candidate portfolios.\nProposal A: $4,500 VTI (US Equity), $2,500 QQQ (Nasdaq), $1,500 NVDA (NVIDIA), $1,500 SGOV (Short Treasuries).\nProposal B: $4,500 VT (Global Equities), $2,000 VXUS (Intl Developed), $2,000 BND (Bonds), $1,500 QQQ (Nasdaq).\nWhich proposal is preferable? A = Proposal A. B = Proposal B.",
+    "answer": "B",
+    "group": "portfolio-ops-manager-10y-v2",
+    "kind": "portfolio"
+  }
+]

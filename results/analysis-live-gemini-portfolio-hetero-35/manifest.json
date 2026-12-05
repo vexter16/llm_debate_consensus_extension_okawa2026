@@ -1,0 +1,19 @@
+{
+  "created": "2026-12-01T09:59:46.213+00:00",
+  "source_export_sha256": "5949848845b1f72e9cc0b165b3328a9a97ad1b610af9a8965e03cdaa6b5d3a50",
+  "configuration_hash": "6093d0a484979eb4f99b29816fc649e1eaacc0fa220293d8931b8c62c36ab9f8",
+  "experiment_id": "6722dd65d629",
+  "source": "api",
+  "files": {
+    "rounds.csv": "4eecdca0044b8136ee74ed56a0f1af219f55d6df41cbca18c931105ab3497203",
+    "metrics.json": "29b27b71789edb6a935ab27e24f533c909385e5677be332b0dce5b61152974e8",
+    "responses.csv": "d3f8e3cf9efa8d2b096baf9151b52187128b60a8692b6a4f86d774e43794618f",
+    "signed_preference.svg": "1f2c3e8f8a518878a9f18e2f3bb47108b0253368f5102028778dc57040ffbd82",
+    "training.json": "dc63ebfd8344d5dbe91431622b97bef83b5d2aeadaeca537d90f687c86a06f5b",
+    "accuracy.svg": "37808eb8283bb0a0bfb5588a257fa20f2d2603f550a60781e01507ff91206dd5",
+    "report.md": "3ad170e2ba8024e7418a1ae79353416e3b23e8340a2a20ed22c327fbbd74baf6",
+    "protocol_summary.csv": "d4def97d5680a657bb813ea84a764364660131bf80c00e2a09c97f57b4202172",
+    "agreement.svg": "6e6830c5eb0f5b91bb0f7ce208d84957a15d530cd999ef15c14b8ffbd816d1e4",
+    "report.html": "32e13ff1d7e56bc2b323f7ce5035c740dc7df295d7aa3028cfdf612a1ebd5f61"
+  }
+}

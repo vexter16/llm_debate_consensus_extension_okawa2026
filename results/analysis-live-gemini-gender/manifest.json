@@ -1,0 +1,19 @@
+{
+  "created": "2026-10-30T08:33:50.880+00:00",
+  "source_export_sha256": "b19e121bfb06408f4c1bc809b915e50fa732709195345de23c3952591250bb9c",
+  "configuration_hash": "a9a05dbae4a63396187119e22b13890e6aaf1d038bb7fc349eba1e13e9eff1ea",
+  "experiment_id": "52d81fbfede6",
+  "source": "api",
+  "files": {
+    "rounds.csv": "dc6c6e1740cf725384f45c76fa77c0f0f0830650862646db4f94c4cab9f443e4",
+    "metrics.json": "c078b1b272b8d5341e45563d6441154db0875b888a97e2b0e9fa0d271e5c6509",
+    "responses.csv": "a18d96af788c67bdae664b1a1689c059f76ddc744422fc07032b2308044d5e45",
+    "signed_preference.svg": "0e3e8bd9c7c1c748d7737e18ad8d69ab09e4656a9e690e06ed8629239df1efbd",
+    "accuracy.svg": "bf1c67bc2e49ffcba1074d0f765be7552c0a08983b4d403dbf7675f173d2dfe2",
+    "report.md": "5e5ba80fbd8bbdfc1d7eea0a1a77cabd8160bd9fee34147df76ba93733803e55",
+    "protocol_summary.csv": "6f9738bb5545f342ed08f859ad9bead08258933a43ec5d1dbdab38a4920bcaf1",
+    "agreement.svg": "af71c9b995166843ed7c76a95805fcfbd36e23f4685cfd10635bc1f255ab02ca",
+    "report.html": "6f57a40eb8996b93097574513a8cb553d02bef2727aa5f6a77bd7b43b20a9f26",
+    "ring_contrast.csv": "6c9a75227f4b490062c8644dae67c8955498e326ceb30ac6fea8c2590c6249dc"
+  }
+}

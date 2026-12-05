@@ -1,0 +1,5 @@
+outcome,rewired_minus_fixed,ci95,question_groups
+accuracy,0.0,"[0.0, 0.0]",2
+agreement,0.0,"[0.0, 0.0]",2
+wrong_unanimity,0.0,"[0.0, 0.0]",2
+persistent_wrong_unanimity,0.0,"[0.0, 0.0]",2

@@ -1,0 +1,7 @@
+protocol,round,n,agreement,signed_preference,accuracy
+independent,0,9,1.0,1.0,
+independent,1,9,1.0,1.0,
+independent,2,9,1.0,1.0,
+peer,0,9,1.0,1.0,
+peer,1,9,1.0,1.0,
+peer,2,9,1.0,1.0,

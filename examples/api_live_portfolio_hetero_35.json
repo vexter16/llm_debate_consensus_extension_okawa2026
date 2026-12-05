@@ -1,0 +1,22 @@
+{
+  "name": "Live Gemini 3.5 Lite · Heterogeneous Temp Ensemble (Okawa Fig. 7)",
+  "mode": "api",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "study": "portfolio",
+  "agents": 5,
+  "rounds": 3,
+  "task_count": 10,
+  "repetitions": 1,
+  "seed": 42,
+  "temperature": 1.1,
+  "send_temperature": true,
+  "heterogeneous": true,
+  "agent_temperatures": [0.3, 0.7, 1.1, 1.5, 1.9],
+  "protocols": ["independent", "peer"],
+  "branch_order": "counterbalanced",
+  "free_tier": true,
+  "requests_per_minute": 13,
+  "request_limit": 300,
+  "notes": "Matched to Study 1 (seed=42, same 10 $10k portfolios) to test Okawa Sec 6.2 & Fig. 7 heterogeneous temperature mitigation."
+}

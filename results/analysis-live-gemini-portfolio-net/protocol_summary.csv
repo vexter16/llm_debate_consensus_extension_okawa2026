@@ -1,0 +1,5 @@
+protocol,label,complete_runs,accuracy,agreement,signed_preference,unanimity,wrong_unanimity,switch_rate,persistent_wrong_unanimity,correct_to_wrong,wrong_to_correct,correct_opportunities,wrong_opportunities,correct_to_wrong_rate,wrong_to_correct_rate
+independent,Independent,10,0.6,0.64,0.2,0.5,0.1,0.19,0.1,10,9,67,33,0.14925373134328357,0.2727272727272727
+peer,All-to-all debate,10,0.7,0.9199999999999999,0.52,0.9,0.3,0.07,0.2,4,3,69,31,0.057971014492753624,0.0967741935483871
+ring,Fixed ring,10,0.6,0.6799999999999999,0.08,0.5,0.2,0.28,0.1,17,11,64,36,0.265625,0.3055555555555556
+rewired,Rewired ring,10,0.5,0.72,0.24,0.5,0.3,0.26,0.1,18,8,63,37,0.2857142857142857,0.21621621621621623

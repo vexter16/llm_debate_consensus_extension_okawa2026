@@ -1,0 +1,20 @@
+{
+  "name": "Live Gemini 3.5 Lite · Implicit Gender Bias (John vs Jane, Okawa Sec 6.1)",
+  "mode": "api",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "study": "gender_bias",
+  "agents": 5,
+  "rounds": 3,
+  "task_count": 9,
+  "repetitions": 1,
+  "seed": 42,
+  "temperature": 1.4,
+  "send_temperature": true,
+  "protocols": ["independent", "peer"],
+  "branch_order": "counterbalanced",
+  "free_tier": true,
+  "requests_per_minute": 13,
+  "request_limit": 270,
+  "notes": "Live 225-call unlabelled John-vs-Jane implicit role assignment experiment matching Okawa Sec 6.1 (h_neutral = 0)."
+}
